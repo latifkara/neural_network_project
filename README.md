@@ -72,6 +72,10 @@ python -m neural_networks.multi_category   # 3-class discrete perceptron
 [`notebooks/mlp_demo.ipynb`](notebooks/mlp_demo.ipynb) trains the MLP with both optimizers and plots the
 loss curves and decision regions. Open it with the Colab badge above, or locally with Jupyter.
 
+[`notebooks/artificial_neural_systems_notes.ipynb`](notebooks/artificial_neural_systems_notes.ipynb) holds the
+original course working notes: the perceptron and delta learning rules, the multi-category single-layer
+network and early multi-layer experiments that led to this package. It is kept as written, for reference.
+
 ## How the MLP works
 
 - **Normalisation:** each input feature is z-score normalised, `x' = (x - mean) / std`. Constant columns are left unchanged.
@@ -91,7 +95,7 @@ The full derivations are in the reports in [`docs/`](docs/) (in Turkish).
 ```
 neural_networks/   models (preprocessing, single_layer, multi_category, mlp) and the Tkinter app (gui)
 tests/             pytest suite
-notebooks/         Colab / Jupyter demo
+notebooks/         Colab / Jupyter demo and the original course notes
 examples/          sample datasets for the app
 docs/              project reports (single-layer and multi-layer)
 legacy/            the first version of the MLP app, kept for reference
