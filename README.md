@@ -1,6 +1,6 @@
 # Neural Networks from Scratch
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<github-user>/neural_network_project/blob/main/notebooks/mlp_demo.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/latifkara/neural_network_project/blob/main/notebooks/mlp_demo.ipynb)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Course project for **Artificial Neural Systems** (KTU, M.Sc., Fall 2024). It contains
@@ -23,7 +23,7 @@ Requires Python 3.9+ with Tkinter (bundled with the standard Python installers o
 on Debian/Ubuntu run `sudo apt install python3-tk`).
 
 ```bash
-git clone https://github.com/<github-user>/neural_network_project.git
+git clone https://github.com/latifkara/neural_network_project.git
 cd neural_network_project
 python -m venv .venv
 # Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
